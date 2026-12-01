@@ -1,8 +1,8 @@
 # Recalculated
 
-[![One-Line Tech Roast](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54.svg)](https://make.fun/c/u-hamsyh-one-line-tech-roast-9db19b54)
-[![Rank](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/rank.svg?repo=arestafirman/tech-roast)](https://make.fun/c/u-hamsyh-one-line-tech-roast-9db19b54)
-[![Reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/reward.svg?repo=arestafirman/tech-roast)](https://make.fun/c/u-hamsyh-one-line-tech-roast-9db19b54)
+[![make.fun · u-hamsyh-one-line-tech-roast-9db19b54](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+[![rank](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/arestafirman/tech-roast/rank.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
+[![reward](https://make.fun/badge/u-hamsyh-one-line-tech-roast-9db19b54/arestafirman/tech-roast/reward.svg)](https://make.fun/bounty/u-hamsyh-one-line-tech-roast-9db19b54?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-one-line-tech-roast-9db19b54)
 
 One-line tech roast for the [One-Line Tech Roast](https://make.fun/c/u-hamsyh-one-line-tech-roast-9db19b54) competition on make.fun.
 
